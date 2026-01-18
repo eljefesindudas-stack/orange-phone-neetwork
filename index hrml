@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orange Phone Network</title>
+  <style>
+    body { font-family: Arial; text-align: center; background: #fff8f0; color: #333; }
+    header { background: #ff6700; color: white; padding: 30px; }
+    nav a { margin: 0 15px; color: white; text-decoration: none; font-weight: bold; }
+    section { padding: 50px 20px; }
+    button { background: #ff6700; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #cc5200; }
+    footer { background: #ff6700; color: white; padding: 15px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Orange Phone Network</h1>
+  <p>Connecting You Everywhere</p>
+  <nav>
+    <a href="#plans">Plans</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="plans">
+  <h2>Our Plans</h2>
+  <p>Affordable mobile plans for everyone.</p>
+  <button>View Plans</button>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <p>High-speed 4G & 5G internet and unlimited calls.</p>
+  <button>Learn More</button>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: support@orangephone.com | Phone: 123-456-789</p>
+  <button>Get in Touch</button>
+</section>
+
+<footer>
+  &copy; 2026 Orange Phone Network
+</footer>
+
+</body>
+</html>
